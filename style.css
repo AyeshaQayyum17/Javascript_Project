@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(270deg, #1d2671, #c33764);
+    background-size: 400% 400%;
+    animation: bgMove 8s infinite;
+    color: white;
+    margin: 0;
+    text-align: center;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: yellow;
+}
+
+/* WELCOME SCREEN */
+.welcome-screen {
+    margin-top: 120px;
+    animation: fadeIn 2.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: yellow;
+    color: blue;
+    margin-top: 20px;
+}
+
+#nextBtn {
+    display: block;
+    margin: 30px auto;
+}
+
+
+/* QUIZ */
+.quiz-container {
+    display: none;
+    margin-top: 120px;
+}
+
+#answers button {
+    display: block;
+    width: 300px;
+    margin: 10px auto;
+}

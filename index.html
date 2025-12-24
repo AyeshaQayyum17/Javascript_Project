@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MCQs Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">MCQs Test</h2>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Quiz</a></li>
+        <li><a href="#">About</a></li>
+    </ul>
+</nav>
+
+<!-- WELCOME SCREEN -->
+<div class="welcome-screen" id="welcomeScreen">
+    <h1>Welcome to our MCQs Test</h1>
+    <p>Test your knowledge in HTML, CSS & JavaScript</p>
+    <button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div class="quiz-container" id="quizScreen">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+    <button id="nextBtn">Next</button>
+    <h3 id="result"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
